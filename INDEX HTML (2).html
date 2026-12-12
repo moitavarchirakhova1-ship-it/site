@@ -1,0 +1,300 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;">
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>კითხვის ჯადოსნური სამყარო</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#" data-page="home">
+    📚 კითხვის ჯადოსნური სამყარო
+  </a>
+
+  <button class="menu-toggle" id="menuToggle">☰</button>
+
+  <nav id="mainNav">
+    <button data-page="home">მთავარი</button>
+    <button data-page="library">ბიბლიოთეკა</button>
+    <button data-page="words">სიტყვების სამყარო</button>
+    <button data-page="games">თამაშები</button>
+    <button data-page="character">ჩემი პერსონაჟი</button>
+    <button data-page="progress">მიღწევები</button>
+  </nav>
+</header>
+
+<main>
+
+<section id="home" class="page active-page">
+  <div class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">✨ იკითხე • აღმოაჩინე • ისწავლე</span>
+
+      <h1>
+        მოგესალმები <span>კითხვის ჯადოსნურ სამყაროში!</span>
+      </h1>
+
+      <p>
+        აქ ყოველი წიგნი თავგადასავალია,
+        ყოველი სიტყვა აღმოჩენა, შენ კი მთავარი გმირი ხარ!
+      </p>
+
+      <button class="btn btn-primary" data-page="library">
+        დაიწყე კითხვა →
+      </button>
+
+      <button class="btn btn-light" data-page="character">
+        შექმენი პერსონაჟი
+      </button>
+
+      <div class="hero-stats">
+        <div><strong id="homeStories">0</strong><span>წაკითხული ისტორია</span></div>
+        <div><strong id="homeWords">0</strong><span>ნასწავლი სიტყვა</span></div>
+        <div><strong id="homeStars">0 ⭐</strong><span>ვარსკვლავები</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="sun">☀️</div>
+      <div class="mascot">🦉</div>
+      <div class="rainbow">🌈</div>
+      <div class="book-stack">📚</div>
+      <div class="sparkle">✦ ✧ ✦</div>
+    </div>
+  </div>
+
+  <section class="section-block">
+    <h2>საიდან დავიწყოთ?</h2>
+
+    <div class="feature-grid">
+      <button class="feature-card lilac" data-page="library">
+        <span class="feature-icon">📖</span>
+        <h3>საკითხავი ბიბლიოთეკა</h3>
+        <p>აირჩიე კლასი, ჟანრი და საინტერესო ისტორია.</p>
+        <b>გახსნა →</b>
+      </button>
+
+      <button class="feature-card mint" data-page="words">
+        <span class="feature-icon">🔤</span>
+        <h3>სიტყვების სამყარო</h3>
+        <p>აღმოაჩინე ახალი სიტყვები.</p>
+        <b>გახსნა →</b>
+      </button>
+
+      <button class="feature-card peach" data-page="games">
+        <span class="feature-icon">🧩</span>
+        <h3>თამაშები და დავალებები</h3>
+        <p>შეამოწმე შენი ცოდნა.</p>
+        <b>თამაში →</b>
+      </button>
+
+      <button class="feature-card sky" data-page="progress">
+        <span class="feature-icon">🏆</span>
+        <h3>ჩემი მიღწევები</h3>
+        <p>ნახე შენი წინსვლა.</p>
+        <b>ნახვა →</b>
+      </button>
+    </div>
+  </section>
+
+  <div class="welcome-strip">
+    <span class="owl-small">🦉</span>
+    <div>
+      <h3>ბუს რჩევა</h3>
+      <p>იკითხე ნელა, წარმოიდგინე ამბავი და აღმოაჩინე ახალი სიტყვები!</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="library" class="page">
+  <div class="page-heading">
+    <span class="eyebrow">📚 აღმოაჩინე ახალი ამბები</span>
+    <h1>საკითხავი ბიბლიოთეკა</h1>
+    <p>აირჩიე კლასი, ჟანრი და შენთვის საინტერესო ისტორია.</p>
+  </div>
+
+  <div class="filters">
+    <label>
+      კლასი
+      <select id="classFilter">
+        <option value="all">ყველა კლასი</option>
+        <option value="2">II კლასი</option>
+        <option value="3">III კლასი</option>
+        <option value="4">IV კლასი</option>
+      </select>
+    </label>
+
+    <label>
+      ჟანრი
+      <select id="genreFilter">
+        <option value="all">ყველა ჟანრი</option>
+      </select>
+    </label>
+
+    <label>
+      მოძებნე ისტორია
+      <input id="searchInput" type="search" placeholder="ისტორიის სათაური...">
+    </label>
+  </div>
+
+  <div id="storyGrid" class="story-grid"></div>
+</section>
+
+
+<section id="story" class="page">
+  <button class="back-link" data-page="library">
+    ← ბიბლიოთეკაში დაბრუნება
+  </button>
+  <article id="storyContent" class="story-reader"></article>
+</section>
+
+
+<section id="words" class="page">
+  <div class="page-heading">
+    <span class="eyebrow">🔤 ისწავლე და გაიმეორე</span>
+    <h1>სიტყვების სამყარო</h1>
+    <p>შეისწავლე ახალი სიტყვები მარტივი განმარტებებით.</p>
+  </div>
+  <div id="wordGrid" class="word-grid"></div>
+</section>
+
+
+<section id="games" class="page">
+  <div class="page-heading">
+    <span class="eyebrow">🎯 ვითამაშოთ და ვისწავლოთ</span>
+    <h1>თამაშები და დავალებები</h1>
+    <p>აირჩიე პასუხი და შეამოწმე შენი ცოდნა.</p>
+  </div>
+
+  <div class="game-layout">
+    <div class="game-card">
+      <span class="game-emoji">💡</span>
+      <h2>გამოიცანი სწორი პასუხი</h2>
+
+      <p id="quizQuestion"></p>
+      <div id="quizOptions" class="quiz-options"></div>
+      <p id="quizFeedback" class="feedback"></p>
+
+      <button id="nextQuestion" class="btn btn-primary">
+        შემდეგი კითხვა →
+      </button>
+    </div>
+
+    <div class="game-side">
+      <div class="side-illustration">🦊</div>
+      <h3>პატარა გამოწვევა</h3>
+      <p>ყურადღებით წაიკითხე კითხვა და აირჩიე სწორი პასუხი!</p>
+      <div class="mini-score">
+        შენი ვარსკვლავები:
+        <b id="gameStars">0 ⭐</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="character" class="page">
+  <div class="page-heading">
+    <span class="eyebrow">🎨 შენი პატარა მეგობარი</span>
+    <h1>შექმენი შენი პერსონაჟი</h1>
+    <p>აირჩიე სახელი და საყვარელი პერსონაჟი.</p>
+  </div>
+
+  <div class="character-panel">
+    <div class="character-preview">
+      <div id="characterFace" class="character-face">🐻</div>
+      <h2 id="characterNameDisplay">ჩემი მეგობარი</h2>
+      <span>კითხვის თანამგზავრი</span>
+    </div>
+
+    <div class="character-form">
+      <label for="characterName">პერსონაჟის სახელი</label>
+      <input id="characterName" type="text" placeholder="ჩაწერე სახელი">
+
+      <p class="form-label">აირჩიე პერსონაჟი</p>
+
+      <div class="avatar-options">
+        <button class="avatar-choice selected" data-avatar="🐻">🐻</button>
+        <button class="avatar-choice" data-avatar="🦊">🦊</button>
+        <button class="avatar-choice" data-avatar="🐰">🐰</button>
+        <button class="avatar-choice" data-avatar="🦉">🦉</button>
+        <button class="avatar-choice" data-avatar="🐸">🐸</button>
+        <button class="avatar-choice" data-avatar="🐱">🐱</button>
+      </div>
+
+      <button id="saveCharacter" class="btn btn-primary">შენახვა ✨</button>
+      <p id="characterFeedback" class="feedback"></p>
+    </div>
+  </div>
+</section>
+
+
+<section id="progress" class="page">
+  <div class="page-heading">
+    <span class="eyebrow">🏆 შენი წარმატებები</span>
+    <h1>ჩემი მიღწევები</h1>
+    <p>ნახე, რამდენად წინ წახვედი!</p>
+  </div>
+
+  <div class="progress-grid">
+    <div class="progress-card">
+      <span>📚</span>
+      <strong id="progressStories">0</strong>
+      <p>წაკითხული ისტორია</p>
+    </div>
+
+    <div class="progress-card">
+      <span>⭐</span>
+      <strong id="progressStars">0</strong>
+      <p>ვარსკვლავი</p>
+    </div>
+
+    <div class="progress-card">
+      <span>🔤</span>
+      <strong id="progressWords">0</strong>
+      <p>ნასწავლი სიტყვა</p>
+    </div>
+
+    <div class="progress-card">
+      <span>🎯</span>
+      <strong id="progressGames">0</strong>
+      <p>სწორი პასუხი</p>
+    </div>
+  </div>
+
+  <div class="achievement-box">
+    <div class="achievement-icon">🥇</div>
+    <div>
+      <h2>კითხვის პატარა ჩემპიონი</h2>
+      <p id="achievementText">წაიკითხე პირველი ისტორია!</p>
+    </div>
+  </div>
+
+  <button id="resetProgress" class="btn btn-light reset-button">
+    პროგრესის განულება
+  </button>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-brand">📚 კითხვის ჯადოსნური სამყარო</div>
+  <p>იკითხე, აღმოაჩინე და გაიზარდე ცოდნით! ✨</p>
+  <small>საბავშვო საგანმანათლებლო პლატფორმა • II–IV კლასები</small>
+</footer>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
+</pre>
+        </body>
+    </html>
